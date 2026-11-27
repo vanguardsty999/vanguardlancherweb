@@ -1,4 +1,4 @@
-const ORIGIN = 'https://gta6-world-brasil-app.atendimento-df1.workers.dev';
+const ORIGIN = 'https://vanguardlancherweb.flexsoundoflife.workers.dev';
 
 export default {
   async fetch(request) {
